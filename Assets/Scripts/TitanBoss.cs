@@ -37,11 +37,37 @@ public class TitanBoss : BossEnemy
     [SerializeField] private float overloadSpeedMultiplier = 1.5f;
     [SerializeField] private float overloadDamageMultiplier = 1.5f;
 
+    [Header("Titan Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip ironSlamClip;
+    [SerializeField] private AudioClip steelChargeClip;
+    [SerializeField] private AudioClip shockwaveClip;
+    [SerializeField] private AudioClip fortressClip;
+    [SerializeField] private AudioClip overloadClip;
+    [SerializeField] private AudioClip deathClip;
+
     private bool isFortified;
     private bool isOverloaded;
     private float baseMoveSpeed;
     private GameObject activeWarning;
     private SpriteRenderer visualRenderer;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null)
+            sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.spatialBlend = 0f;
+    }
+
+    private void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null)
+            sfxSource.PlayOneShot(clip);
+    }
 
     protected override void Start()
     {
@@ -60,6 +86,7 @@ public class TitanBoss : BossEnemy
         if (!isOverloaded && maxHp > 0f && currentHp <= maxHp * overloadHealthPercent)
         {
             isOverloaded = true;
+            PlaySfx(overloadClip);
             enemyMovespeed = baseMoveSpeed * overloadSpeedMultiplier;
         }
     }
@@ -92,6 +119,7 @@ public class TitanBoss : BossEnemy
 
     private IEnumerator IronSlam()
     {
+        PlaySfx(ironSlamClip);
         Vector2 impactPoint = player != null ? (Vector2)player.transform.position : (Vector2)transform.position;
         activeWarning = SpawnEffect(slamWarningPrefab, impactPoint, slamRadius * 2f);
         yield return new WaitForSeconds(warningTime);
@@ -110,6 +138,8 @@ public class TitanBoss : BossEnemy
     {
         if (player == null)
             yield break;
+
+        PlaySfx(steelChargeClip);
 
         Vector2 direction = ((Vector2)player.transform.position - (Vector2)transform.position).normalized;
         if (direction.sqrMagnitude < 0.001f)
@@ -159,6 +189,7 @@ public class TitanBoss : BossEnemy
 
     private IEnumerator GroundShockwave()
     {
+        PlaySfx(shockwaveClip);
         Vector2 origin = transform.position;
         GameObject wave = SpawnEffect(shockwavePrefab, origin, shockwaveRadius * 2f);
         float elapsed = 0f;
@@ -191,6 +222,7 @@ public class TitanBoss : BossEnemy
 
     private IEnumerator IronFortress()
     {
+        PlaySfx(fortressClip);
         isFortified = true;
         Color originalColor = visualRenderer != null ? visualRenderer.color : Color.white;
         float elapsed = 0f;
@@ -259,6 +291,12 @@ public class TitanBoss : BossEnemy
 
     protected override void Die()
     {
+        if (isDead)
+            return;
+
+        if (deathClip != null)
+            AudioSource.PlayClipAtPoint(deathClip, transform.position);
+
         ClearWarning();
         StopAllCoroutines();
         base.Die();

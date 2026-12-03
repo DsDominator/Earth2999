@@ -232,7 +232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyMovespeed: 2
-  maxHp: 300
+  maxHp: 500
   hpBar: {fileID: 6896850933047874942}
   enterDamage: 20
   stayDamage: 3

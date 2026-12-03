@@ -49,6 +49,19 @@ public class InfernoBoss : BossEnemy
     [Header("Flame Trail Settings")]
     [SerializeField] private bool flipFlameTrailDirection = false;
 
+    [Header("Inferno Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip fireballClip;
+    [SerializeField] private AudioClip flameBurstClip;
+    [SerializeField] private AudioClip lavaGroundClip;
+    [SerializeField] private AudioClip flameTrailChargeClip;
+    [SerializeField] private AudioClip flameTrailIgniteClip;
+    [SerializeField] private AudioClip meteorWarningClip;
+    [SerializeField] private AudioClip meteorFallClip;
+    [SerializeField] private AudioClip meteorImpactClip;
+    [SerializeField] private AudioClip rageClip;
+    [SerializeField] private AudioClip deathClip;
+
     private bool isRageMode = false;
     private float originalMoveSpeed;
     private Coroutine meteorCoroutine;
@@ -58,6 +71,23 @@ public class InfernoBoss : BossEnemy
 
     private readonly System.Collections.Generic.List<GameObject>
         activeEffects = new System.Collections.Generic.List<GameObject>();
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null)
+            sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.spatialBlend = 0f;
+    }
+
+    private void PlaySfx(AudioClip clip, float volume = 1f)
+    {
+        if (clip != null && sfxSource != null)
+            sfxSource.PlayOneShot(clip, volume);
+    }
 
     // =====================================
     // START
@@ -96,6 +126,7 @@ public class InfernoBoss : BossEnemy
         if (currentHp <= maxHp * rageHealthPercent)
         {
             isRageMode = true;
+            PlaySfx(rageClip);
 
             enemyMovespeed *= rageSpeedMultiplier;
 
@@ -162,6 +193,8 @@ public class InfernoBoss : BossEnemy
         if (fireballPrefab == null || player == null)
             return;
 
+        PlaySfx(fireballClip);
+
         Vector2 direction =
             ((Vector2)player.transform.position -
              (Vector2)transform.position).normalized;
@@ -190,6 +223,8 @@ public class InfernoBoss : BossEnemy
     {
         if (flameBurstPrefab == null)
             return;
+
+        PlaySfx(flameBurstClip);
 
         GameObject effect = Instantiate(
             flameBurstPrefab,
@@ -220,6 +255,8 @@ public class InfernoBoss : BossEnemy
     {
         if (lavaGroundPrefab == null || player == null)
             return;
+
+        PlaySfx(lavaGroundClip);
 
         Vector2 spawnPosition = player.transform.position;
 
@@ -288,6 +325,8 @@ public class InfernoBoss : BossEnemy
                 Quaternion.identity
             );
 
+            PlaySfx(meteorWarningClip, 0.7f);
+
             RegisterEffect(warning);
 
             yield return new WaitForSeconds(meteorWarningTime);
@@ -315,6 +354,8 @@ public class InfernoBoss : BossEnemy
                 startPosition,
                 Quaternion.identity
             );
+
+            PlaySfx(meteorFallClip, 0.75f);
 
             RegisterEffect(meteor);
 
@@ -360,6 +401,8 @@ public class InfernoBoss : BossEnemy
                 Quaternion.identity
             );
 
+            PlaySfx(meteorImpactClip, 0.8f);
+
             RegisterEffect(impact);
 
             FireDamageArea damageArea =
@@ -399,6 +442,8 @@ public class InfernoBoss : BossEnemy
 
     private IEnumerator FlameTrailCoroutine(Vector2 direction)
     {
+        PlaySfx(flameTrailChargeClip);
+
         if (flameWarningPrefab != null)
         {
             Vector3 warningPosition =
@@ -454,6 +499,8 @@ public class InfernoBoss : BossEnemy
             Quaternion.Euler(0, 0, trailAngle)
         );
 
+        PlaySfx(flameTrailIgniteClip);
+
         RegisterEffect(activeFlameTrail);
 
         FireDamageArea damageArea =
@@ -489,6 +536,9 @@ public class InfernoBoss : BossEnemy
     {
         if (isDead)
             return;
+
+        if (deathClip != null)
+            AudioSource.PlayClipAtPoint(deathClip, transform.position);
 
         if (meteorCoroutine != null)
         {

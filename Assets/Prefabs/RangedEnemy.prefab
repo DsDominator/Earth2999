@@ -232,7 +232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyMovespeed: 3
-  maxHp: 50
+  maxHp: 100
   hpBar: {fileID: 3839823852752986279}
   enterDamage: 10
   stayDamage: 1
@@ -245,7 +245,7 @@ MonoBehaviour:
   firePoint: {fileID: 844446251262191573}
   attackRange: 8
   fireRate: 1.5
-  bulletDamage: 5
+  bulletDamage: 20
   bulletSpeed: 8
 --- !u!1001 &3802262429017257658
 PrefabInstance:

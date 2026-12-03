@@ -41,6 +41,17 @@ public class ThunderBoss : BossEnemy
     [SerializeField] private float rageSpeedMultiplier = 1.3f;
     [SerializeField] private float rageDamageMultiplier = 1.5f;
 
+    [Header("Thunder Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip thunderShotClip;
+    [SerializeField] private AudioClip chainChargeClip;
+    [SerializeField] private AudioClip chainZapClip;
+    [SerializeField] private AudioClip strikeChargeClip;
+    [SerializeField] private AudioClip strikeImpactClip;
+    [SerializeField] private AudioClip electricFieldClip;
+    [SerializeField] private AudioClip rageClip;
+    [SerializeField] private AudioClip deathClip;
+
     private bool isUsingSkill;
     private bool isRageMode;
 
@@ -49,6 +60,23 @@ public class ThunderBoss : BossEnemy
     private GameObject activeStrikeEffect;
     private GameObject activeChainEffect;
     private GameObject activeElectricField;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null)
+            sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.spatialBlend = 0f;
+    }
+
+    private void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null)
+            sfxSource.PlayOneShot(clip);
+    }
 
     // =====================================
     // UPDATE
@@ -76,6 +104,8 @@ public class ThunderBoss : BossEnemy
         if (currentHp <= maxHp * rageHealthPercent)
         {
             isRageMode = true;
+
+            PlaySfx(rageClip);
 
             skillCooldown *= rageCooldownMultiplier;
             enemyMovespeed *= rageSpeedMultiplier;
@@ -128,6 +158,7 @@ public class ThunderBoss : BossEnemy
     private IEnumerator ThunderShot()
     {
         isUsingSkill = true;
+        PlaySfx(thunderShotClip);
 
         Debug.Log("Thunder Boss: Thunder Shot!");
 
@@ -183,6 +214,7 @@ public class ThunderBoss : BossEnemy
     private IEnumerator ChainLightning()
     {
         isUsingSkill = true;
+        PlaySfx(chainChargeClip);
 
         Debug.Log("Thunder Boss: Chain Lightning!");
 
@@ -217,6 +249,7 @@ public class ThunderBoss : BossEnemy
         }
 
         ClearWarning();
+        PlaySfx(chainZapClip);
 
         // Tạo hiệu ứng sét
         if (chainLightningPrefab != null)
@@ -261,6 +294,7 @@ public class ThunderBoss : BossEnemy
     private IEnumerator LightningStrike()
     {
         isUsingSkill = true;
+        PlaySfx(strikeChargeClip);
 
         Debug.Log("Thunder Boss: Lightning Strike Charging!");
 
@@ -294,6 +328,7 @@ public class ThunderBoss : BossEnemy
         }
 
         ClearWarning();
+        PlaySfx(strikeImpactClip);
 
         Debug.Log("Thunder Boss: Lightning Strike Impact!");
 
@@ -342,6 +377,7 @@ public class ThunderBoss : BossEnemy
     private IEnumerator ElectricField()
     {
         isUsingSkill = true;
+        PlaySfx(electricFieldClip);
 
         Debug.Log("Thunder Boss: Electric Field!");
 
@@ -449,6 +485,9 @@ public class ThunderBoss : BossEnemy
     {
         if (isDead)
             return;
+
+        if (deathClip != null)
+            AudioSource.PlayClipAtPoint(deathClip, transform.position);
 
         Debug.Log("THUNDER BOSS DEFEATED!");
 

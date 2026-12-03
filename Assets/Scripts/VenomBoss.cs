@@ -38,11 +38,39 @@ public class VenomBoss : BossEnemy
     [SerializeField] private float rageSpeedMultiplier = 1.3f;
     [SerializeField] private float rageDamageMultiplier = 1.5f;
 
+    [Header("Venom Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip venomShotClip;
+    [SerializeField] private AudioClip poisonChargeClip;
+    [SerializeField] private AudioClip poisonBurstClip;
+    [SerializeField] private AudioClip toxicFieldClip;
+    [SerializeField] private AudioClip minionSummonClip;
+    [SerializeField] private AudioClip teleportClip;
+    [SerializeField] private AudioClip rageClip;
+    [SerializeField] private AudioClip deathClip;
+
     private bool isUsingSkill;
     private bool isRageMode;
 
     private GameObject activeWarning;
     private GameObject activeToxicField;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null)
+            sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.spatialBlend = 0f;
+    }
+
+    private void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null)
+            sfxSource.PlayOneShot(clip);
+    }
 
     protected override void Update()
     {
@@ -66,6 +94,8 @@ public class VenomBoss : BossEnemy
         if (currentHp <= maxHp * rageHealthPercent)
         {
             isRageMode = true;
+
+            PlaySfx(rageClip);
 
             skillCooldown *= rageCooldownMultiplier;
             enemyMovespeed *= rageSpeedMultiplier;
@@ -111,6 +141,7 @@ public class VenomBoss : BossEnemy
             case 4:     
                 PlaySkillAnimation();
                 base.Teleport();
+                PlaySfx(teleportClip);
                 break;
         }
     }
@@ -122,6 +153,7 @@ public class VenomBoss : BossEnemy
     private IEnumerator VenomShot()
     {
         isUsingSkill = true;
+        PlaySfx(venomShotClip);
 
         Debug.Log("Venom Boss: Venom Shot!");
 
@@ -177,6 +209,7 @@ public class VenomBoss : BossEnemy
     private IEnumerator PoisonExplosion()
     {
         isUsingSkill = true;
+        PlaySfx(poisonChargeClip);
 
         Debug.Log("Venom Boss: Poison Explosion Charging!");
 
@@ -206,6 +239,7 @@ public class VenomBoss : BossEnemy
         }
 
         ClearWarning();
+        PlaySfx(poisonBurstClip);
 
         if (poisonExplosionPrefab != null)
         {
@@ -251,6 +285,7 @@ public class VenomBoss : BossEnemy
     private IEnumerator ToxicField()
     {
         isUsingSkill = true;
+        PlaySfx(toxicFieldClip);
 
         Debug.Log("Venom Boss: Toxic Field!");
 
@@ -316,6 +351,7 @@ public class VenomBoss : BossEnemy
     private void SummonPoisonMinions()
     {
         isUsingSkill = true;
+        PlaySfx(minionSummonClip);
 
         Debug.Log("Venom Boss: Summon Poison Minions!");
 
@@ -358,6 +394,9 @@ public class VenomBoss : BossEnemy
     {
         if (isDead)
             return;
+
+        if (deathClip != null)
+            AudioSource.PlayClipAtPoint(deathClip, transform.position);
 
         // Xóa tất cả hiệu ứng của Boss
         ClearWarning();

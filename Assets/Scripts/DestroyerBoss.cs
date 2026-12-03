@@ -37,8 +37,35 @@ public class DestroyerBoss : BossEnemy
     [SerializeField] private float rageHealthPercent = 0.5f;
     [SerializeField] private float rageCooldownMultiplier = 0.5f;
 
+    [Header("Destroyer Audio")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip laserChargeClip;
+    [SerializeField] private AudioClip laserFireClip;
+    [SerializeField] private AudioClip mineDeployClip;
+    [SerializeField] private AudioClip groundSlamClip;
+    [SerializeField] private AudioClip turretSummonClip;
+    [SerializeField] private AudioClip rageClip;
+    [SerializeField] private AudioClip deathClip;
+
     private bool isUsingSkill;
     private bool isRageMode;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null)
+            sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.spatialBlend = 0f;
+    }
+
+    private void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null)
+            sfxSource.PlayOneShot(clip);
+    }
 
     protected override void Update()
     {
@@ -62,6 +89,8 @@ public class DestroyerBoss : BossEnemy
         if (currentHp <= maxHp * rageHealthPercent)
         {
             isRageMode = true;
+
+            PlaySfx(rageClip);
 
             skillCooldown *= rageCooldownMultiplier;
             enemyMovespeed *= 1.25f;
@@ -112,6 +141,7 @@ public class DestroyerBoss : BossEnemy
     private IEnumerator LaserBeam()
     {
         isUsingSkill = true;
+        PlaySfx(laserChargeClip);
 
         Debug.Log("Destroyer: Laser Charging!");
 
@@ -213,6 +243,7 @@ public class DestroyerBoss : BossEnemy
         }
 
         Debug.Log("Destroyer: Laser Fired!");
+        PlaySfx(laserFireClip);
 
         // Duy trì Laser
         yield return new WaitForSeconds(laserDuration);
@@ -233,6 +264,7 @@ public class DestroyerBoss : BossEnemy
     private IEnumerator MineField()
     {
         isUsingSkill = true;
+        PlaySfx(mineDeployClip);
 
         Debug.Log("Destroyer: Mine Field!");
 
@@ -265,6 +297,7 @@ public class DestroyerBoss : BossEnemy
     private IEnumerator GroundSlam()
     {
         isUsingSkill = true;
+        PlaySfx(groundSlamClip);
 
         Debug.Log("Destroyer: Ground Slam Charging!");
 
@@ -356,6 +389,7 @@ public class DestroyerBoss : BossEnemy
     private void SummonTurrets()
     {
         isUsingSkill = true;
+        PlaySfx(turretSummonClip);
 
         Debug.Log("Destroyer: Summon Turrets!");
 
@@ -394,6 +428,9 @@ public class DestroyerBoss : BossEnemy
     {
         // Kiểm tra tránh gọi Die nhiều lần
         if (isDead) return;
+
+        if (deathClip != null)
+            AudioSource.PlayClipAtPoint(deathClip, transform.position);
 
         // Xóa tất cả Turret đang tồn tại
         Turret[] turrets = FindObjectsByType<Turret>(
