@@ -92328,7 +92328,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -648, y: -56.71994}
+  m_AnchoredPosition: {x: -648, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &372549024
@@ -93295,6 +93295,11 @@ MonoBehaviour:
     upgradeName: Quick Reload
     description: Reduce Pistol reload time by 20%.
     icon: {fileID: 21300000, guid: c2d801bdb75eacd4abf543a76477e156, type: 3}
+  - weapon: 0
+    upgrade: 9
+    upgradeName: Explosive Rounds
+    description: Reduce Pistol magazine capacity by 25%; shots explode on impact and damage nearby enemies.
+    icon: {fileID: 21300000, guid: c2d801bdb75eacd4abf543a76477e156, type: 3}
   - weapon: 1
     upgrade: 3
     upgradeName: Extra Pellets
@@ -93325,6 +93330,11 @@ MonoBehaviour:
     upgradeName: Extended Magazine
     description: Increase Sniper maximum ammo capacity by 20%.
     icon: {fileID: 21300000, guid: b5f980422a6d4674daa8a66571587efd, type: 3}
+  - weapon: 0
+    upgrade: 9
+    upgradeName: PistolExplosiveRounds
+    description: "Reduces pistol magazine capacity by 25%. Bullets explode on impact, dealing splash damage equal to half the bullet\u2019s damage."
+    icon: {fileID: 21300000, guid: c2d801bdb75eacd4abf543a76477e156, type: 3}
   upgradePanel: {fileID: 2021405609}
   upgradeNames:
   - {fileID: 156710245}
@@ -98597,7 +98607,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.6413126, y: 0.5}
-  m_AnchoredPosition: {x: 68.99997, y: 317}
+  m_AnchoredPosition: {x: 68.99996, y: 317}
   m_SizeDelta: {x: 1493.79, y: 276.68}
   m_Pivot: {x: 0.49999997, y: 0.5}
 --- !u!114 &631350505
@@ -101513,7 +101523,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -56.71994}
+  m_AnchoredPosition: {x: 0, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1114544997
@@ -101592,7 +101602,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -648, y: -56.71994}
+  m_AnchoredPosition: {x: -648, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1152341430
@@ -104445,7 +104455,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -56.71994}
+  m_AnchoredPosition: {x: 0, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1768530364
@@ -106055,8 +106065,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d47c0f99cc63f44d90f56fc511f76a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 1000
-  currentHealth: 1000
+  maxHealth: 100
+  currentHealth: 100
   moveSpeed: 5
   damageMultiplier: 1
   critChance: 0.25
@@ -107301,7 +107311,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 648, y: -56.71994}
+  m_AnchoredPosition: {x: 648, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2054858493
@@ -107455,7 +107465,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 648, y: -56.71994}
+  m_AnchoredPosition: {x: 648, y: -56.72}
   m_SizeDelta: {x: 0, y: 99.39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2117116511

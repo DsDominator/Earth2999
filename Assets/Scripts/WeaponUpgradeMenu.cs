@@ -20,7 +20,9 @@ public enum UpgradeType
 
     SniperPenetration,
     SniperReloadSpeed,
-    SniperAmmoCapacity
+    SniperAmmoCapacity,
+
+    PistolExplosiveRounds
 }
 
 [System.Serializable]

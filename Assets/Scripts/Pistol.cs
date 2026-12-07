@@ -2,9 +2,25 @@ using UnityEngine;
 
 public class Pistol : Weapon
 {
+    private bool explosiveRounds;
+
     protected override void Fire()
     {
-        SpawnBullet();
+        if (firePos == null || bulletPrefabs == null)
+            return;
+
+        GameObject bulletObject = Instantiate(
+            bulletPrefabs,
+            firePos.position,
+            firePos.rotation
+        );
+
+        if (explosiveRounds)
+        {
+            PlayerBullet bullet = bulletObject.GetComponent<PlayerBullet>();
+            if (bullet != null)
+                bullet.EnableExplosion();
+        }
     }
     public override void ApplyUpgrade(UpgradeType upgrade)
     {
@@ -21,6 +37,13 @@ public class Pistol : Weapon
 
             case UpgradeType.PistolReloadSpeed:
                 reloadTime *= 0.8f;
+                break;
+
+            case UpgradeType.PistolExplosiveRounds:
+                explosiveRounds = true;
+                maxAmmo = Mathf.Max(1, Mathf.FloorToInt(maxAmmo * 0.75f));
+                currentAmmo = Mathf.Min(currentAmmo, maxAmmo);
+                UpdateAmmoText();
                 break;
         }
     }

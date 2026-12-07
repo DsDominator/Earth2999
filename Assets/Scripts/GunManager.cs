@@ -28,6 +28,7 @@ public class GunManager : MonoBehaviour
     [SerializeField] private Image[] upgradeIcons;
 
     private WeaponUpgrade[] currentOptions = new WeaponUpgrade[3];
+    private HashSet<UpgradeType> acquiredUpgrades = new HashSet<UpgradeType>();
 
     private Weapon[] weapons = new Weapon[3];
     private int currentSlot = -1;
@@ -73,6 +74,15 @@ public class GunManager : MonoBehaviour
                 upgrade = UpgradeType.PistolReloadSpeed,
                 upgradeName = "Quick Reload",
                 description = "Reduce Pistol reload time by 20%.",
+                icon = null
+            },
+
+            new WeaponUpgrade
+            {
+                weapon = WeaponType.Pistol,
+                upgrade = UpgradeType.PistolExplosiveRounds,
+                upgradeName = "Explosive Rounds",
+                description = "Reduce Pistol magazine capacity by 25%; shots explode on impact and damage nearby enemies.",
                 icon = null
             },
 
@@ -208,8 +218,7 @@ public class GunManager : MonoBehaviour
 
     private void RandomUpgrade()
     {
-        List<WeaponUpgrade> available =
-            new List<WeaponUpgrade>(allUpgrades);
+        List<WeaponUpgrade> available = GetAvailableUpgrades();
 
         if (available.Count < 3)
         {
@@ -227,15 +236,31 @@ public class GunManager : MonoBehaviour
         }
     }
 
+    private List<WeaponUpgrade> GetAvailableUpgrades()
+    {
+        List<WeaponUpgrade> available = new List<WeaponUpgrade>();
+        if (allUpgrades == null)
+            return available;
+
+        foreach (WeaponUpgrade upgrade in allUpgrades)
+        {
+            if (upgrade.upgrade != UpgradeType.PistolExplosiveRounds ||
+                !acquiredUpgrades.Contains(upgrade.upgrade))
+                available.Add(upgrade);
+        }
+
+        return available;
+    }
+
     // =========================
     // SHOW UPGRADE MENU
     // =========================
 
     public void ShowUpgradeMenu()
     {
-        if (allUpgrades == null || allUpgrades.Length < 3)
+        if (GetAvailableUpgrades().Count < 3)
         {
-            Debug.LogError("Need at least 3 upgrade options!");
+            Debug.LogError("Need at least 3 available weapon upgrades!");
             return;
         }
 
@@ -287,6 +312,8 @@ public class GunManager : MonoBehaviour
         }
 
         targetWeapon.ApplyUpgrade(selected.upgrade);
+        if (selected.upgrade == UpgradeType.PistolExplosiveRounds)
+            acquiredUpgrades.Add(selected.upgrade);
 
         Debug.Log(
             selected.weapon + " upgraded: " + selected.upgrade

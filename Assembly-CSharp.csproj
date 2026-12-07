@@ -67,6 +67,7 @@
     <Compile Include="Assets\Scripts\Turret.cs" />
     <Compile Include="Assets\Scripts\Pistol.cs" />
     <Compile Include="Assets\Scripts\ExplosionEnemy.cs" />
+    <Compile Include="Assets\Scripts\PlayerExplosion.cs" />
     <Compile Include="Assets\Scripts\TitanBoss.cs" />
     <Compile Include="Assets\Scripts\TurretBullet.cs" />
     <Compile Include="Assets\Scripts\LaserController.cs" />

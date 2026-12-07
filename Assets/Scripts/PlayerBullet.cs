@@ -14,6 +14,10 @@ public class PlayerBullet : MonoBehaviour
 
     [Header("Penetration")]
     [SerializeField] private int maxPenetration = 1;
+    [Header("Explosive Rounds")]
+    [SerializeField] private float explosionRadius = 2.5f;
+    [SerializeField] private GameObject explosionPrefab;
+    private bool explodesOnHit;
 
     private int enemiesHit = 0;
 
@@ -110,7 +114,59 @@ public class PlayerBullet : MonoBehaviour
 
         if (enemiesHit >= maxPenetration)
         {
+            if (explodesOnHit)
+                Explode();
+
             Destroy(gameObject);
+        }
+    }
+
+    public void EnableExplosion()
+    {
+        explodesOnHit = true;
+    }
+
+    private void Explode()
+    {
+        float explosionDamage = finalDamage * 0.5f;
+
+        if (explosionPrefab != null)
+        {
+            GameObject explosion = Instantiate(
+                explosionPrefab,
+                transform.position,
+                Quaternion.identity
+            );
+
+            PlayerExplosion playerExplosion =
+                explosion.GetComponentInChildren<PlayerExplosion>();
+
+            if (playerExplosion != null)
+            {
+                playerExplosion.SetDamage(explosionDamage, isCritical);
+                return;
+            }
+        }
+
+        // Fallback for prefabs without a PlayerExplosion component.
+        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, explosionRadius);
+        HashSet<Enemy> damagedEnemies = new HashSet<Enemy>();
+        HashSet<Turret> damagedTurrets = new HashSet<Turret>();
+
+        foreach (Collider2D hit in hits)
+        {
+            if (hit.CompareTag("Enemy"))
+            {
+                Enemy enemy = hit.GetComponentInParent<Enemy>();
+                if (enemy != null && damagedEnemies.Add(enemy))
+                    enemy.TakeDamage(explosionDamage, isCritical);
+            }
+            else if (hit.CompareTag("Turret"))
+            {
+                Turret turret = hit.GetComponentInParent<Turret>();
+                if (turret != null && damagedTurrets.Add(turret))
+                    turret.TakeDamage(explosionDamage);
+            }
         }
     }
 
