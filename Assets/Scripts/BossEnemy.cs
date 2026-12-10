@@ -14,6 +14,7 @@ public class BossEnemy : Enemy
     
     protected bool isDead = false;
     protected float nextSkillTime = 0f;
+    private bool isClone;
     [Header("Boss Animation")]
     [SerializeField] protected Animator animator;
 
@@ -29,6 +30,12 @@ public class BossEnemy : Enemy
 
         animator.SetTrigger("Skill");
     }
+
+    /// <summary>Marks this boss instance as a summoned copy, not a stage boss.</summary>
+    public void SetAsClone()
+    {
+        isClone = true;
+    }
     protected override void Update()
     {
         base.Update();
@@ -42,7 +49,15 @@ public class BossEnemy : Enemy
         if (isDead) return;
 
         isDead = true;
-        gameManager.BossDefeated();
+        if (isClone)
+        {
+            base.Die();
+            return;
+        }
+
+        if (gameManager != null)
+            gameManager.BossDefeated();
+
         if (gameManager != null && gameManager.HasMoreBosses())
         {
             Instantiate(usbPrefabs, transform.position, Quaternion.identity);

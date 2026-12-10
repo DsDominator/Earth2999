@@ -108,9 +108,10 @@ public class GameManager : MonoBehaviour
 
         isChoosingUpgrade = true;
 
+        // Spend only the energy required for this level and carry any excess
+        // toward the next upgrade.
+        currentEnergy -= energyThreshold;
         energyThreshold *= 1.06f;
-
-        currentEnergy = 0f;
 
         UpdateEnergyBar();
 
@@ -120,6 +121,10 @@ public class GameManager : MonoBehaviour
     private void OnPlayerUpgraded()
     {
         isChoosingUpgrade = false;
+
+        // A large pickup can leave enough energy to qualify for another level.
+        if (currentEnergy >= energyThreshold)
+            OpenUpgradeMenu();
     }
 
     // =========================

@@ -69,6 +69,7 @@
     <Compile Include="Assets\Scripts\ExplosionEnemy.cs" />
     <Compile Include="Assets\Scripts\PlayerExplosion.cs" />
     <Compile Include="Assets\Scripts\TitanBoss.cs" />
+    <Compile Include="Assets\Scripts\ShadowBoss.cs" />
     <Compile Include="Assets\Scripts\TurretBullet.cs" />
     <Compile Include="Assets\Scripts\LaserController.cs" />
     <Compile Include="Assets\Scripts\BossEnemy.cs" />
@@ -95,6 +96,7 @@
     <Compile Include="Assets\Scripts\EnemyBossBullet.cs" />
     <Compile Include="Assets\Scripts\Explosion.cs" />
     <Compile Include="Assets\Scripts\HealEnemy.cs" />
+    <Compile Include="Assets\Scripts\ShadowEnemy.cs" />
     <Compile Include="Assets\Scripts\Weapon.cs" />
     <Compile Include="Assets\Scripts\Sniper.cs" />
   </ItemGroup>

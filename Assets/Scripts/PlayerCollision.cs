@@ -52,6 +52,12 @@ public class PlayerCollision : MonoBehaviour
             Destroy(collision.gameObject);
             audioManager.PlayEnergySound();
         }
+        else if (collision.CompareTag("BigEnergy"))
+        {
+            gameManager.AddEnergy(1.5f);
+            Destroy(collision.gameObject);
+            audioManager.PlayEnergySound();
+        }
         else if (collision.CompareTag("ThunderShot"))
         {
             Player player = GetComponent<Player>();

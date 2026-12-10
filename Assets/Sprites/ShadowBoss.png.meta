@@ -1,0 +1,604 @@
+fileFormatVersion: 2
+guid: e60b780b28006a845b21f25b9ef74a45
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5601578936287278042
+    second: ShadowBoss_0
+  - first:
+      213: -7100905717122392998
+    second: ShadowBoss_1
+  - first:
+      213: 1428498325116286219
+    second: ShadowBoss_2
+  - first:
+      213: 2526053796288157557
+    second: ShadowBoss_3
+  - first:
+      213: 3511184403599971070
+    second: ShadowBoss_4
+  - first:
+      213: -4152186971414211896
+    second: ShadowBoss_5
+  - first:
+      213: -1351478373226041147
+    second: ShadowBoss_6
+  - first:
+      213: 8764667618929588798
+    second: ShadowBoss_7
+  - first:
+      213: 4466915986837361935
+    second: ShadowBoss_8
+  - first:
+      213: -5546523160200432369
+    second: ShadowBoss_9
+  - first:
+      213: -3752760402875302552
+    second: ShadowBoss_10
+  - first:
+      213: -4342251478923005883
+    second: ShadowBoss_11
+  - first:
+      213: 4091146244441520875
+    second: ShadowBoss_12
+  - first:
+      213: -4581268194361444189
+    second: ShadowBoss_13
+  - first:
+      213: 7580891628065460707
+    second: ShadowBoss_14
+  - first:
+      213: -4566015753652926253
+    second: ShadowBoss_15
+  - first:
+      213: -8010482324985530986
+    second: ShadowBoss_16
+  - first:
+      213: 4499765932148639212
+    second: ShadowBoss_17
+  - first:
+      213: -1832846011033995121
+    second: ShadowBoss_18
+  - first:
+      213: -8140777487853777445
+    second: ShadowBoss_19
+  - first:
+      213: -1348689586696781213
+    second: ShadowBoss_20
+  - first:
+      213: 53826915113942541
+    second: ShadowBoss_21
+  - first:
+      213: 1897938660038617279
+    second: ShadowBoss_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShadowBoss_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 606
+        width: 208
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c4949c2a13342b0800000000000000
+      internalID: -5601578936287278042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 611
+        width: 208
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c116b5fd3847d90800000000000000
+      internalID: -7100905717122392998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 610
+        width: 208
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05fbce78ab03d310800000000000000
+      internalID: 1428498325116286219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_3
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 609
+        width: 208
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577584b4b885e0320800000000000000
+      internalID: 2526053796288157557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_4
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 608
+        width: 208
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2d77dac9b3ab030800000000000000
+      internalID: 3511184403599971070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_5
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 607
+        width: 208
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2d9dfd2f77066c0800000000000000
+      internalID: -4152186971414211896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 208
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c03d3a74959e3de0800000000000000
+      internalID: -1351478373226041147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_7
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 361
+        width: 208
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3abaa023ca52a970800000000000000
+      internalID: 8764667618929588798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_8
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 361
+        width: 208
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0554fc5c6cadfd30800000000000000
+      internalID: 4466915986837361935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_9
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 361
+        width: 208
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05b6c1929ac603b0800000000000000
+      internalID: -5546523160200432369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_10
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 360
+        width: 208
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d377beb448bebc0800000000000000
+      internalID: -3752760402875302552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_11
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 357
+        width: 208
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540316149493db3c0800000000000000
+      internalID: -4342251478923005883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 208
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea3c1065dba6c830800000000000000
+      internalID: 4091146244441520875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1
+        width: 208
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a87a4e89d01c60c0800000000000000
+      internalID: -4581268194361444189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_14
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 0
+        width: 208
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1139b35ccb43960800000000000000
+      internalID: 7580891628065460707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_15
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1
+        width: 208
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d80ea42dd042a0c0800000000000000
+      internalID: -4566015753652926253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_16
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1
+        width: 208
+        height: 358
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69531bb44cc05d090800000000000000
+      internalID: -8010482324985530986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowBoss_17
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1
+        width: 208
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5cf164641627e30800000000000000
+      internalID: 4499765932148639212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 726eb94d5b15a3b48a4e2b38ec798b6e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":208.0,"y":277.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ShadowBoss_0: -5601578936287278042
+      ShadowBoss_1: -7100905717122392998
+      ShadowBoss_10: -3752760402875302552
+      ShadowBoss_11: -4342251478923005883
+      ShadowBoss_12: 4091146244441520875
+      ShadowBoss_13: -4581268194361444189
+      ShadowBoss_14: 7580891628065460707
+      ShadowBoss_15: -4566015753652926253
+      ShadowBoss_16: -8010482324985530986
+      ShadowBoss_17: 4499765932148639212
+      ShadowBoss_2: 1428498325116286219
+      ShadowBoss_3: 2526053796288157557
+      ShadowBoss_4: 3511184403599971070
+      ShadowBoss_5: -4152186971414211896
+      ShadowBoss_6: -1351478373226041147
+      ShadowBoss_7: 8764667618929588798
+      ShadowBoss_8: 4466915986837361935
+      ShadowBoss_9: -5546523160200432369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

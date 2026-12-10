@@ -1,0 +1,443 @@
+fileFormatVersion: 2
+guid: 1cf18d6d036fa55419b3723a784b745e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -768340878785537977
+    second: ShadowEnemy_0
+  - first:
+      213: -4191398461196570848
+    second: ShadowEnemy_1
+  - first:
+      213: -2446550434887095673
+    second: ShadowEnemy_2
+  - first:
+      213: -1678517689203858091
+    second: ShadowEnemy_3
+  - first:
+      213: -7520187596502342028
+    second: ShadowEnemy_4
+  - first:
+      213: -5923998545434746823
+    second: ShadowEnemy_5
+  - first:
+      213: 4916293403789385585
+    second: ShadowEnemy_6
+  - first:
+      213: -7860138954685644893
+    second: ShadowEnemy_7
+  - first:
+      213: 141695562268364777
+    second: ShadowEnemy_8
+  - first:
+      213: 8447312355126257276
+    second: ShadowEnemy_9
+  - first:
+      213: -8679275365434887070
+    second: ShadowEnemy_10
+  - first:
+      213: -7497533014139359295
+    second: ShadowEnemy_11
+  - first:
+      213: -3423951264422181801
+    second: ShadowEnemy_12
+  - first:
+      213: 2489569679425559801
+    second: ShadowEnemy_13
+  - first:
+      213: 5931230706305874333
+    second: ShadowEnemy_14
+  - first:
+      213: 1120772431547593663
+    second: ShadowEnemy_15
+  - first:
+      213: -7971844752073693159
+    second: ShadowEnemy_16
+  - first:
+      213: -5432154743169357582
+    second: ShadowEnemy_17
+  - first:
+      213: -5721328359669995471
+    second: ShadowEnemy_18
+  - first:
+      213: 4356000301880440673
+    second: ShadowEnemy_19
+  - first:
+      213: -5121220293831030639
+    second: ShadowEnemy_20
+  - first:
+      213: 6676591824600119681
+    second: ShadowEnemy_21
+  - first:
+      213: -9088431993189139678
+    second: ShadowEnemy_22
+  - first:
+      213: -1566699771448054384
+    second: ShadowEnemy_23
+  - first:
+      213: -7685553295493942219
+    second: ShadowEnemy_24
+  - first:
+      213: -5691289556544924638
+    second: ShadowEnemy_25
+  - first:
+      213: -6105545586508529395
+    second: ShadowEnemy_26
+  - first:
+      213: -6528072397855726652
+    second: ShadowEnemy_27
+  - first:
+      213: 8504723704809994681
+    second: ShadowEnemy_28
+  - first:
+      213: -5643970034430361241
+    second: ShadowEnemy_29
+  - first:
+      213: -8839220115241268311
+    second: ShadowEnemy_30
+  - first:
+      213: -76753994988815485
+    second: ShadowEnemy_31
+  - first:
+      213: -7680095206024600837
+    second: ShadowEnemy_32
+  - first:
+      213: 6181977910774436851
+    second: ShadowEnemy_33
+  - first:
+      213: 8122306495656645360
+    second: ShadowEnemy_34
+  - first:
+      213: 7297656383916021626
+    second: ShadowEnemy_35
+  - first:
+      213: 2855870362333346297
+    second: ShadowEnemy_36
+  - first:
+      213: -6484692790844350524
+    second: ShadowEnemy_37
+  - first:
+      213: 4991024724253660033
+    second: ShadowEnemy_38
+  - first:
+      213: -7560510882175931769
+    second: ShadowEnemy_39
+  - first:
+      213: 65585220521162416
+    second: ShadowEnemy_40
+  - first:
+      213: -4995720104112794931
+    second: ShadowEnemy_41
+  - first:
+      213: 7527242297994652177
+    second: ShadowEnemy_42
+  - first:
+      213: 935985356096899437
+    second: ShadowEnemy_43
+  - first:
+      213: -4614531306134780745
+    second: ShadowEnemy_44
+  - first:
+      213: -1489810632822051813
+    second: ShadowEnemy_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShadowEnemy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 225
+        width: 271
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7489395aa0e4655f0800000000000000
+      internalID: -768340878785537977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 224
+        width: 271
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f62487e4925d5c0800000000000000
+      internalID: -4191398461196570848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_2
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 222
+        width: 271
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a2a73875b1c0ed0800000000000000
+      internalID: -2446550434887095673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 220
+        width: 271
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5556bc90e05b4b8e0800000000000000
+      internalID: -1678517689203858091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_4
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 218
+        width: 271
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476ed22893de2a790800000000000000
+      internalID: -7520187596502342028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_5
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 218
+        width: 271
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9306e69a5bab9cda0800000000000000
+      internalID: -5923998545434746823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_6
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 216
+        width: 271
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f56789dce2a3440800000000000000
+      internalID: 4916293403789385585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadowEnemy_7
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 212
+        width: 271
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af70c8f34d2be290800000000000000
+      internalID: -7860138954685644893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e416a4fc5d858c64c866b8bc36eca054
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":271.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ShadowEnemy_0: -768340878785537977
+      ShadowEnemy_1: -4191398461196570848
+      ShadowEnemy_2: -2446550434887095673
+      ShadowEnemy_3: -1678517689203858091
+      ShadowEnemy_4: -7520187596502342028
+      ShadowEnemy_5: -5923998545434746823
+      ShadowEnemy_6: 4916293403789385585
+      ShadowEnemy_7: -7860138954685644893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
